@@ -14,11 +14,11 @@ This group chat app lets people in Facebook groups form chats with subsets of th
 
 Our user is heavily involved in a Facebook group with thousands of members but has no easy way to discuss a specific event or interest with the most enthusiastic and engaged members of this group. This app will give them a simple way to start a conversation with people. It's like a Facebook group message with an expiration date or a collection of Slack channels where only important information is saved and the rest can be easily discarded. Minimize spam and communicate more effectively with your fellow group members.
 
-Similar Apps:
+### Similar Apps:
 - Slack
 - Facebook Messenger
 
-Also look at:
+### Also look at:
 - iOS' built-in texting
 - WhatsApp
 - GroupMe
@@ -26,7 +26,7 @@ Also look at:
 # Technical
 
 ## External Services
-- Facebook
+- Facebook login
 
 ## Screens
 - Facebook connect to Login
@@ -40,15 +40,14 @@ Also look at:
 - (extra) Setting time limit/expiration for channel
 
 ## View/View Controllers/Classes
-- Views 
+### Views 
 ???
-- View Controllers
+### View Controllers
 ???
-- Classes
+### Classes
 ???
 
 ## Data Models
-- Data Models
 User
 Channel
 ???
